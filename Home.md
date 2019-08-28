@@ -4,7 +4,7 @@
 
 
 //Mpeg4 video of Adams simulation here
-[Animation Video](Adams_Sim_Folder/robot_pathFollowing.mp4)
+[Animation Video](https://github.com/rishabbajaj/FourAxisRobot/blob/master/Adams_Sim_Folder/robot_pathFollowing.mp4)
 
 
 
