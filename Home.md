@@ -4,7 +4,7 @@
 
 
 //Mpeg4 video of Adams simulation here
-
+[Animation Video](Adams_Sim_Folder/robot_pathFollowing.mp4)
 
 
 
